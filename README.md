@@ -5,6 +5,19 @@ score for how likely each crop is to show the blossom-end "dimple" (the
 bottom of the peach) — so you can review the best candidates first instead
 of scrubbing through hours of footage by hand.
 
+## Quick Start
+
+```bash
+git clone https://github.com/JGarner20/peach-picker.git
+cd peach-picker
+pip install -r requirements.txt
+python3 peach_picker_gui.py
+```
+
+That's it — the GUI window will open. Point it at a folder of your videos
+and click "🍑 Pick Peaches!". See [Setup](#setup) below if you hit any
+install snags.
+
 ## What's included
 
 - **`peach_picker_gui.py`** — a simple, cute desktop app. Point it at a
