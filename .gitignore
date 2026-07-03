@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Videos and generated output -- don't commit your footage or results
+*.mp4
+*.mov
+*.m4v
+crops/
+top_crops/
+sheets/
+peach_picker_output/
